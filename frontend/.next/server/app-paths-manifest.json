@@ -1,0 +1,10 @@
+{
+  "/page": "app/page.js",
+  "/switches/page": "app/switches/page.js",
+  "/login/page": "app/login/page.js",
+  "/settings/email/page": "app/settings/email/page.js",
+  "/alerts/page": "app/alerts/page.js",
+  "/settings/telegram/page": "app/settings/telegram/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/settings/siem/page": "app/settings/siem/page.js"
+}
